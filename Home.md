@@ -1,3 +1,3 @@
 ## Welcome to the Freelens wiki!
 
-### Documentazione di Freelens Free IDE for Kubernetes
+### Freelens Free IDE for Kubernetes documentation
