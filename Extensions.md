@@ -9,11 +9,21 @@ If an extension is deemed essential by the Freelens community, you can request t
 Below we list, thanks to your reports, the various extensions based on what was said before, such as whether or not they have already been adapted for Freelens.
 
 ## Extensions already adapted for Freelens
-* -
+* [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
+To view container logs and connect to them via shell.
+* [Deployment Image Update](https://github.com/ottimis/freelens-version-update)<br/>
+To simplify update of deployment image tag (containers & initContainers).
+* [Extension Certificate Info](https://github.com/jkroepke/lens-extension-certificate-info)<br/>
+See expire date from certificates inside kubernetes secrets.
 
-## Extensions already adapted for Freelens
-* -
+## Extensions that the community has requested to be adapted for Freelens
+* [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
+Helps to debug pods.
+* [Multi Pod Logs](https://github.com/andrea-falco/lens-multi-pod-logs/issues/16)<br/>
+enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes..
 
-(Work-In-Progress)
+## Extensions that the community would like to include directly in the Freelens app
+* [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
+To view container logs and connect to them via shell.
 
-
+Want to report a new extension? Don't hesitate to contact us!
