@@ -24,7 +24,7 @@ enables you to see logs from multiple pods (and multiple containers within the p
 
 ## Extensions that the community would like to include directly in the Freelens app
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
-To view container logs and connect to them via shell.
+To view container logs and connect to them via shell.<br/>
 WorkInProgress: https://github.com/freelensapp/freelens/pull/134
 
 Want to report a new extension? Don't hesitate to contact us!
