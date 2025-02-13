@@ -21,7 +21,9 @@ See expire date from certificates inside kubernetes secrets.
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
 Helps to debug pods.
 * [Multi Pod Logs](https://github.com/andrea-falco/lens-multi-pod-logs/issues/16)<br/>
-enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes..
+Enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes..
+* [Resource Map](https://github.com/nevalla/lens-resource-map-extension/issues/29)<br/>
+Displays Kubernetes resources and their relations as a real-time force-directed graph
 
 ## Extensions that the community would like to include directly in the Freelens app
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
