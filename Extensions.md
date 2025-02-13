@@ -11,6 +11,7 @@ Below we list, thanks to your reports, the various extensions based on what was 
 ## Extensions already adapted for Freelens
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
 To view container logs and connect to them via shell.
+[Already included in the Freelens app, no need to install it anymore]
 * [Deployment Image Update](https://github.com/ottimis/freelens-version-update)<br/>
 To simplify update of deployment image tag (containers & initContainers).
 * [Extension Certificate Info](https://github.com/jkroepke/lens-extension-certificate-info)<br/>
@@ -25,6 +26,6 @@ enables you to see logs from multiple pods (and multiple containers within the p
 ## Extensions that the community would like to include directly in the Freelens app
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
 To view container logs and connect to them via shell.<br/>
-WorkInProgress: https://github.com/freelensapp/freelens/pull/134
+[Already included in the Freelens app, no need to install it anymore]
 
 Want to report a new extension? Don't hesitate to contact us!
