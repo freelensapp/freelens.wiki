@@ -16,12 +16,12 @@ To view container logs and connect to them via shell.<br/>
 To simplify update of deployment image tag (containers & initContainers).
 * [Extension Certificate Info](https://github.com/jkroepke/lens-extension-certificate-info)<br/>
 See expire date from certificates inside kubernetes secrets.
+* [Multi Pod Logs](https://github.com/andrea-falco/freelens-multi-pod-logs)<br/>
+Enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes.
 
 ## Extensions that the community has requested to be adapted for Freelens
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
 Helps to debug pods.
-* [Multi Pod Logs](https://github.com/andrea-falco/lens-multi-pod-logs/issues/16)<br/>
-Enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes..
 * [Resource Map](https://github.com/nevalla/lens-resource-map-extension/issues/29)<br/>
 Displays Kubernetes resources and their relations as a real-time force-directed graph
 
