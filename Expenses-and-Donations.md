@@ -1,5 +1,10 @@
 Anyone can support the Freelens project by making donations to cover maintenance costs and invest in its development.  
 
+If you also want to donate to the Freelens project you can currently do so directly through GitHub Sponsors:  
+https://github.com/sponsors/freelensapp
+
+If you want to use another system, please feel free to contact us via discussions or by opening an issue, thanks!
+
 For now, let's start by making our balance sheet transparent through this page.
 Later, we'll see if we can use systems like Open Collective or evolve in another way.
 
@@ -22,4 +27,4 @@ Total: $245 per year (approximate)
 
 ## Donations
 Currently, 2025_02_23, the donations related to the Freelens project are:  
-Total: $156 per year
+Total: $156 per year  
