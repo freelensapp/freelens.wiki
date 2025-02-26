@@ -24,6 +24,8 @@ Enables you to see logs from multiple pods (and multiple containers within the p
 Helps to debug pods.
 * [Resource Map](https://github.com/nevalla/lens-resource-map-extension/issues/29)<br/>
 Displays Kubernetes resources and their relations as a real-time force-directed graph
+* [FluxCD](https://github.com/okaufmann/lens-extension-fluxcd/issues/3)<br/>
+Integrates FluxCD support
 
 ## Extensions that the community would like to include directly in the Freelens app
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
