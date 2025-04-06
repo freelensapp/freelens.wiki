@@ -8,6 +8,8 @@ If you want to use another system, please feel free to contact us via discussion
 For now, let's start by making our balance sheet transparent through this page.
 Later, we'll see if we can use systems like Open Collective or evolve in another way.
 
+The remainder of the essential expenses will then be invested in the development of Freelens in agreement with the core team and the community.
+
 ## Expenses
 Currently, 2025_02_23, the expenses related to the Freelens project are as follows:  
 
@@ -26,5 +28,5 @@ Required for [Freelens official website](https://www.freelens.app/)
 Total: $245 per year (approximate)
 
 ## Donations
-Currently, 2025_02_23, the donations related to the Freelens project are:  
-Total: $156 per year  
+Currently, 2025_04_06, the donations related to the Freelens project are:  
+Total: $228 per year  
