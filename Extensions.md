@@ -18,12 +18,15 @@ To simplify update of deployment image tag (containers & initContainers).
 See expire date from certificates inside kubernetes secrets.
 * [Multi Pod Logs](https://github.com/andrea-falco/freelens-multi-pod-logs)<br/>
 Enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes.
+* [Resource Map](https://github.com/nevalla/lens-resource-map-extension/issues/29)<br/>
+Displays Kubernetes resources and their relations as a real-time force-directed graph<br/>
+The original has not been adapted, but there are currently two forks:<br/>
+[Resource Map fork by GHARBIyasmine](https://github.com/GHARBIyasmine/Freelens-resource-map-extension)<br/>
+[Resource Map fork by omarluq](https://github.com/omarluq/freelens-resource-map-extension)
 
 ## Extensions that the community has requested to be adapted for Freelens
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
 Helps to debug pods.
-* [Resource Map](https://github.com/nevalla/lens-resource-map-extension/issues/29)<br/>
-Displays Kubernetes resources and their relations as a real-time force-directed graph
 * [FluxCD](https://github.com/okaufmann/lens-extension-fluxcd/issues/3)<br/>
 Integrates FluxCD support
 
