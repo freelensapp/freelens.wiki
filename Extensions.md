@@ -22,7 +22,7 @@ Enables you to see logs from multiple pods (and multiple containers within the p
 Displays Kubernetes resources and their relations as a real-time force-directed graph<br/>
 The original has not been adapted, but there are currently two forks:<br/>
 [Resource Map fork by GHARBIyasmine](https://github.com/GHARBIyasmine/Freelens-resource-map-extension)<br/>
-[Resource Map fork by omarluq](https://github.com/omarluq/freelens-resource-map-extension)
+[Resource Map fork by omarluq](https://github.com/omarluq/freelens-resource-map-extension)<br/>
 The development of the new official version for Freelens is starting from them:<br/>
 [Freelens Resource Map Extension](https://github.com/omarluq/freelens-resource-map-extension)
 
