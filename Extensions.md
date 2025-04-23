@@ -23,6 +23,8 @@ Displays Kubernetes resources and their relations as a real-time force-directed 
 The original has not been adapted, but there are currently two forks:<br/>
 [Resource Map fork by GHARBIyasmine](https://github.com/GHARBIyasmine/Freelens-resource-map-extension)<br/>
 [Resource Map fork by omarluq](https://github.com/omarluq/freelens-resource-map-extension)
+The development of the new official version for Freelens is starting from them:
+[Freelens Resource Map Extension](https://github.com/omarluq/freelens-resource-map-extension)
 
 ## Extensions that the community has requested to be adapted for Freelens
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
