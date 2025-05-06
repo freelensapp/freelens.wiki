@@ -9,6 +9,8 @@ If an extension is deemed essential by the Freelens community, you can request t
 Below we list, thanks to your reports, the various extensions based on what was said before, such as whether or not they have already been adapted for Freelens.
 
 ## Extensions already adapted for Freelens
+* [Example](https://github.com/freelensapp/freelens-extension-example)<br/>
+The example extensions that might be used as a template by the developers.<br/>
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
 To view container logs and connect to them via shell.<br/>
 [Already included in the Freelens app, no need to install it anymore]
