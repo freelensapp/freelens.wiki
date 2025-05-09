@@ -14,5 +14,5 @@ Freelens Free IDE for Kubernetes documentation
 
 ## Documentation
 
-- [Shell](../Documenation/Shell)
+- [Shell](../Documentation/Shell)
 
