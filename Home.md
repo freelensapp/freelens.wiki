@@ -11,8 +11,5 @@ Freelens Free IDE for Kubernetes documentation
 
 - [Development](Development)
 - [Publishing](Publishing)
-
-## Documentation
-
-- [Shell](Documentation/Shell)
+- [Code documentation)(Code-documentation)
 
