@@ -1,0 +1,21 @@
+On this page you can find references to sources that have cited the Freelens project, whether articles, videos, etc.
+
+If you also have a source to report that talks about us, contact us and we will add it, thanks!
+
+## Reddit
+
+* [freelens: Free IDE for Kubernetes](https://www.reddit.com/r/kubernetes/comments/1jnzqsn/freelens_free_ide_for_kubernetes/) 
+
+## LinkedIn
+
+* [Roman Belshevitz](https://www.linkedin.com/feed/update/urn:li:activity:7325822779952381955/) 
+
+* [Jan-Otto Kröpke](https://www.linkedin.com/feed/update/urn:li:activity:7308774415360581633/) 
+
+## Youtube
+
+* [Kubernetes GUIs deel 3: Freelens](https://www.youtube.com/watch?v=-7mX3POD278)
+
+## Telegram
+
+* [Kubernative by Palark channel](https://t.me/kubernative)
