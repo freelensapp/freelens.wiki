@@ -9,7 +9,6 @@ If you also have a source to report that talks about us, contact us and we will 
 ## LinkedIn
 
 * [Roman Belshevitz](https://www.linkedin.com/feed/update/urn:li:activity:7325822779952381955/) 
-
 * [Jan-Otto Kröpke](https://www.linkedin.com/feed/update/urn:li:activity:7308774415360581633/) 
 
 ## Youtube
