@@ -2,7 +2,7 @@ Freelens organization with its projects is growing fast!
 
 That's why everyone is welcome to contribute at a higher level!
 
-Whether you want to become a maintainer of one of the repositories or part of the core team, feel free to contact us via the core team or via freelens@freelens.app!
+Whether you want to become a maintainer of one of the repositories or part of the core team, feel free to contact us via the [core team](https://github.com/freelensapp/freelens#core-team) or via freelens@freelens.app!
 
 Below the core team lists some roles that are needed or need to be delegated as the project grows and the organization scales.
 If you would like to apply for tasks that are not listed here, for a variation or to apply in another way, please do not hesitate to contact us.
