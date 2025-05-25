@@ -11,6 +11,12 @@ Below we list, thanks to your reports, the various extensions based on what was 
 ## Extensions created for Freelens and that are part of its organization
 * [freelens-ai](https://github.com/freelensapp/freelens-ai)<br/>
 
+## Extensions already adapted for Freelens and that are part of its organization
+* [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
+Displays Kubernetes resources and their relations as a real-time force-directed graph
+* [FluxCD](https://github.com/freelensapp/freelens-extension-fluxcd)<br/>
+Integrates FluxCD support
+
 ## Extensions already adapted for Freelens
 * [Example](https://github.com/freelensapp/freelens-extension-example)<br/>
 The example extensions that might be used as a template by the developers.<br/>
@@ -23,10 +29,6 @@ To simplify update of deployment image tag (containers & initContainers).
 See expire date from certificates inside kubernetes secrets.
 * [Multi Pod Logs](https://github.com/andrea-falco/freelens-multi-pod-logs)<br/>
 Enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes.
-* [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
-Displays Kubernetes resources and their relations as a real-time force-directed graph
-* [FluxCD](https://github.com/freelensapp/freelens-extension-fluxcd)<br/>
-Integrates FluxCD support
 
 ## Extensions that the community has requested to be adapted for Freelens
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
