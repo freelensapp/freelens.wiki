@@ -10,6 +10,7 @@ Below we list, thanks to your reports, the various extensions based on what was 
 
 ## Extensions created for Freelens and that are part of its organization
 * [freelens-ai](https://github.com/freelensapp/freelens-ai)<br/>
+Automate complex tasks and enhance productivity through GenAI & LLMs.
 
 ## Extensions already adapted for Freelens and that are part of its organization
 * [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
