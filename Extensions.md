@@ -8,6 +8,9 @@ If an extension is deemed essential by the Freelens community, you can request t
 
 Below we list, thanks to your reports, the various extensions based on what was said before, such as whether or not they have already been adapted for Freelens.
 
+## Extensions created for Freelens and that are part of its organization
+* [freelens-ai](https://github.com/freelensapp/freelens-ai)<br/>
+
 ## Extensions already adapted for Freelens
 * [Example](https://github.com/freelensapp/freelens-extension-example)<br/>
 The example extensions that might be used as a template by the developers.<br/>
@@ -20,19 +23,14 @@ To simplify update of deployment image tag (containers & initContainers).
 See expire date from certificates inside kubernetes secrets.
 * [Multi Pod Logs](https://github.com/andrea-falco/freelens-multi-pod-logs)<br/>
 Enables you to see logs from multiple pods (and multiple containers within the pod) on Kubernetes.
-* [Resource Map](https://github.com/nevalla/lens-resource-map-extension/issues/29)<br/>
-Displays Kubernetes resources and their relations as a real-time force-directed graph<br/>
-The original has not been adapted, but there are currently two forks:<br/>
-[Resource Map fork by GHARBIyasmine](https://github.com/GHARBIyasmine/Freelens-resource-map-extension)<br/>
-[Resource Map fork by omarluq](https://github.com/omarluq/freelens-resource-map-extension)<br/>
-The development of the new official version for Freelens is starting from them:<br/>
-[Freelens Resource Map Extension](https://github.com/freelensapp/freelens-resource-map-extension)
+* [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
+Displays Kubernetes resources and their relations as a real-time force-directed graph
+* [FluxCD](https://github.com/freelensapp/freelens-extension-fluxcd)<br/>
+Integrates FluxCD support
 
 ## Extensions that the community has requested to be adapted for Freelens
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
 Helps to debug pods.
-* [FluxCD](https://github.com/okaufmann/lens-extension-fluxcd/issues/3)<br/>
-Integrates FluxCD support
 
 ## Extensions that the community would like to include directly in the Freelens app
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
