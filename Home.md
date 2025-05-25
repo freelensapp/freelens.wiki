@@ -12,6 +12,7 @@ Freelens Free IDE for Kubernetes documentation
 
 - [Development](Development)
 - [Publishing](Publishing)
+- [We want You!](We-want-you!)
 
 ## Code
 
