@@ -1,24 +1,24 @@
 ## Github Releases
 
 New release requires to run [npm-version](.github/workflows/npm-version.yaml)
-workflow first that creates a new PR for new version then it triggers
+workflow first that creates a new PR for a new version, then it triggers
 [tag](.github/workflows/tag.yaml) after merge.
 
 As all other automated workflows, it uses `automated` environment.
 
 The [release](.github/workflows/release.yaml) workflow runs on new tag and
-first creates a hidden pre-release then each worker adds a binary artifact to
-it and after they all are finished correctly, the release is marked as the
+first creates a hidden pre-release, then each worker adds a binary artifact to
+it and after they are all finished correctly, the release is marked as the
 latest.
 
 The `signing` environment with all secrets used for it works only from `v*`
 tags and `sign/*` branches. The branches might be created for fixing existing
 releases.
 
-The process might stuck if notarization or Azure signing fails, then simple
+The process might get stuck if notarization or Azure signing fails, then simple
 retry of the single job can help.
 
-After release is published it should be edited to contain only key points
+After the release is published, it should be edited to contain only key points
 rather than full notes of all single updates.
 
 _Secrets and variables_
@@ -47,7 +47,7 @@ a release and uploading release artifacts.
 ## APT repository
 
 The same [release](.github/workflows/release.yaml) workflow creates APT
-repository and uploads APT indexes as a part of the Github Releases.
+repository and uploads APT indexes as part of the GitHub Releases.
 
 The `apt-signing` environment with all secrets used for it works only from
 `v*` tags and `apt-sign/*` branches. The branches might be created for fixing
@@ -58,23 +58,23 @@ _Secrets and variables_
 - `GH_TOKEN`: PAT of [freelensbot](https://github.com/freelensbot) for downloading/uploading release artifacts
 - `GPG_KEY_ID`: full length of the public key ID; not a secret value
 - `GPG_PASSPHRASE`: GPG private key must have a passphrase and it is used by [pinentry](.github/scripts/pinentry.sh) wrapper; must be changed if GPG private key has a new passphrase.
-- `GPG_PRIVATE_KEY`: GPG private key; we use cv25519 algorithm which is the default kind of keys (ECC); the secret is from the exported private key with ASCII armor then sent to public key server network
+- `GPG_PRIVATE_KEY`: GPG private key; we use cv25519 algorithm, which is the default kind of keys (ECC); the secret is from the exported private key with ASCII armor, then sent to the public key server network
 
 ## AUR
 
 The updates are handled in our
 [freelensapp/freelens-aur](https://github.com/freelensapp/freelens-aur)
-repository by Renovate bot.
+repository by the Renovate bot.
 
-If bot does not see the new release yet, it might be triggered from
+If the bot does not see the new release yet, it might be triggered from
 [Dependency Dashboard](https://github.com/freelensapp/freelens-aur/issues/1).
 It should create a new PR for a new version.
 
-PR must be reviewed then merged manually. It will publish the new version to
+PR must be reviewed and then merged manually. It will publish the new version to
 AUR.
 
-If `pkgrel` number must be changed then only `freelens-bin/PKGBUILD` file
-should be edited as `freelens-bin/.SRCINFO` file will be overwritted.
+If `pkgrel` number must be changed, then only `freelens-bin/PKGBUILD` file
+should be edited as `freelens-bin/.SRCINFO` file will be overwritten.
 
 _Secrets and variables_
 
@@ -84,36 +84,36 @@ _Secrets and variables_
 
 ## Flathub
 
-The updates are handled by Flathub project and after new version is released
+The updates are handled by the Flathub project, and after a new version is released
 the PR should appear in
 [flathub/app.freelens.Freelens](https://github.com/flathub/app.freelens.Freelens)
 repository.
 
-PR must be reviewed then merged manually.
+PR must be reviewed and then merged manually.
 
 After ~4 hours after merge it should be published.
 
 ## Homebrew
 
-The updates are handled by Homebrew project and after new version is released
+The updates are handled by the Homebrew project, and after a new version is released
 the PR should appear in
 [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) repository
-and it should be merged by Homebrew project after some time.
+and it should be merged by the Homebrew project after some time.
 
 ## Homepage
 
-Our Homepage is hosted as Github Pages in our
+Our Homepage is hosted as GitHub Pages in our
 [freelensapp/freelensapp.github.io](https://github.com/freelensapp/freelensapp.github.io)
 repository.
 
-The updates are managed by Renovate bot.
+The updates are managed by the Renovate bot.
 
-If bot does not see the new release yet, it might be triggered from
+If the bot does not see the new release yet, it might be triggered from
 [Dependency
 Dashboard](https://github.com/freelensapp/freelensapp.github.io/issues/1). It
 should create a new PR for a new version.
 
-PR must be reviewed then merged manually. It will publish a new version.
+PR must be reviewed and then merged manually. It will publish a new version.
 
 ## NPM packages
 
@@ -130,42 +130,44 @@ _Secrets and variables_
 
 ## Scoop
 
-The updates are handled by Scoop project and after new version is released the
+The updates are handled by the Scoop project, and after a new version is released, the
 PR should appear in
 [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) repository
-and it should be merged by Scoop project after some time.
+and it should be merged by the Scoop project after some time.
 
 ## Snapcraft
 
 The updates are handled in our
 [freelensapp/freelens-snap](https://github.com/freelensapp/freelens-snap)
-repository by Renovate bot.
+repository by the Renovate bot.
 
-If bot does not see the new release yet, it might be triggered from
+If the bot does not see the new release yet, it might be triggered from
 [Dependency Dashboard](https://github.com/freelensapp/freelens-snap/issues/4).
 It should create a new PR for a new version.
 
-PR must be reviewed then merged manually.
+PR must be reviewed and then merged manually.
 
-Snapcraft build service uses a fork repository
-[dex4er/freelens-snap](https://github.com/dex4er/freelens-snap) as the source
-then fork must be synced to start the new build visible on
+Snapcraft build service uses a forked repository
+[dex4er/freelens-snap](https://github.com/dex4er/freelens-snap) as the source,
+then the fork must be synced to start the new build visible on
 [builds](https://snapcraft.io/freelens/builds) page.
 
-All automated builds go to edge channel then can be promoted to stable
+All automated builds go to the edge channel, then can be promoted to stable
 manually on [releases](https://snapcraft.io/freelens/releases) page.
 
 ## WinGet
 
 The updates are handled in our
 [freelensapp/winget-pkgs](https://github.com/freelensapp/winget-pkgs)
-repository by [Automated WinGet
-update](https://github.com/freelensapp/winget-pkgs/actions/workflows/winget-update.yaml)
-workflow.
+repository forked from the original repo. Our workflows and the configuration are in a separate `updates` branch.
 
-The workflow is triggered by cron everyday or can be run manually on the
-`updates` branch.
+The updates are triggered by the Renovate bot.
 
-It will create a new PR to
+If the bot does not see the new release yet, it might be triggered from
+[Dependency
+Dashboard](https://github.com/freelensapp/winget-pkgs/issues/4). It
+should create a new PR for a new version.
+
+PR must be reviewed and then merged manually. It will create a new PR to
 [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) which will
 be reviewed and merged by Microsoft.
