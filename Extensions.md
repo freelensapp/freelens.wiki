@@ -12,7 +12,9 @@ Below we list, thanks to your reports, the various extensions based on what was 
 * [freelens-ai-extension](https://github.com/freelensapp/freelens-ai-extension)<br/>
 Automate complex tasks and enhance productivity through GenAI & LLMs.
 * [freelens-kamaji-extension](https://github.com/freelensapp/freelens-kamaji-extension)<br/>
-Freelens extension for [Kamaji](https://kamaji.clastix.io/), the Kubernetes Control Plane Manager
+Freelens extension for [Kamaji](https://kamaji.clastix.io/), the Kubernetes Control Plane Manager<br/>
+<br/>
+These extensions all have the wording freelens-extension-name.
 
 ## Extensions already adapted for Freelens and that are part of its organization
 * [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
