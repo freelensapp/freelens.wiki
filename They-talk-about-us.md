@@ -6,6 +6,10 @@ If you also have a source to report that talks about us, contact us and we will 
 
 * [freelens: Free IDE for Kubernetes](https://www.reddit.com/r/kubernetes/comments/1jnzqsn/freelens_free_ide_for_kubernetes/) 
 
+## Dev.to
+
+* [Freelens: Your New Best Friend for Kubernetes Management](https://dev.to/githubopensource/freelens-your-new-best-friend-for-kubernetes-management-569h) 
+
 ## LinkedIn
 
 * [Roman Belshevitz](https://www.linkedin.com/feed/update/urn:li:activity:7325822779952381955/) 
