@@ -9,7 +9,7 @@ If an extension is deemed essential by the Freelens community, you can request t
 Below we list, thanks to your reports, the various extensions based on what was said before, such as whether or not they have already been adapted for Freelens.
 
 ## Extensions created for Freelens and that are part of its organization
-* [freelens-ai](https://github.com/freelensapp/freelens-ai)<br/>
+* [freelens-ai-extension](https://github.com/freelensapp/freelens-ai-extension)<br/>
 Automate complex tasks and enhance productivity through GenAI & LLMs.
 
 ## Extensions already adapted for Freelens and that are part of its organization
