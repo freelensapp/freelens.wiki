@@ -10,6 +10,10 @@ If you also have a source to report that talks about us, contact us and we will 
 
 * [Freelens: Your New Best Friend for Kubernetes Management](https://dev.to/githubopensource/freelens-your-new-best-friend-for-kubernetes-management-569h) 
 
+## Medium
+
+* [Goodbye Lens, Hello Freelens: The Latest Open-Source Jackpot for Kubernetes Teams](https://blog.devops.dev/goodbye-lens-hello-freelens-the-latest-open-source-jackpot-for-kubernetes-teams-ff769d659b62)
+
 ## LinkedIn
 
 * [Roman Belshevitz](https://www.linkedin.com/feed/update/urn:li:activity:7325822779952381955/) 
