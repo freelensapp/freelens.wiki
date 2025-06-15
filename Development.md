@@ -143,9 +143,9 @@ Additional repositories for distributing packages:
 
 ## Releasing
 
-The [Automated npm version](../workflows/npm-version.yaml) workflow
+The [Automated npm version](../.githubworkflows/npm-version.yaml) workflow
 prepares a new PR for semantic versioning. After the PR is merged, the
-[Release](.github/workflows/release.yaml) workflow handles the release
+[Release](../.github/workflows/release.yaml) workflow handles the release
 process:
 
 1. Prepares a new draft release.
