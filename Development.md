@@ -143,9 +143,9 @@ Additional repositories for distributing packages:
 
 ## Releasing
 
-The [Automated npm version](../.github/workflows/npm-version.yaml) workflow
+The [Automated npm version](https://github.com/freelensapp/freelens/blob/main/.github/workflows/npm-version.yaml) workflow
 prepares a new PR for semantic versioning. After the PR is merged, the
-[Release](../.github/workflows/release.yaml) workflow handles the release
+[Release](https://github.com/freelensapp/freelens/blob/main/.github/workflows/release.yaml) workflow handles the release
 process:
 
 1. Prepares a new draft release.
