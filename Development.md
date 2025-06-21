@@ -16,7 +16,7 @@ Install a compiler and Python setuptools, for example:
 
 ```sh
 # Debian/Ubuntu
-apt install build-essential python3-setuptools
+apt install build-essential python3-setuptools libnss3 
 # MacOS
 brew install bash python3-setuptools
 # Windows
