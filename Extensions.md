@@ -38,6 +38,8 @@ Enables you to see logs from multiple pods (and multiple containers within the p
 ## Extensions that the community has requested to be adapted for Freelens
 * [Debug Pods](https://github.com/pashevskii/debug-pods-lens-extension/issues/13)<br/>
 Helps to debug pods.
+* [Trivy Operator](https://github.com/aquasecurity/trivy-operator-lens-extension/issues/33)<br/>
+Trivy Operator Extension - Provides visibility into reports for Kubernetes workloads stored as Trivy custom security resources.
 
 ## Extensions that the community would like to include directly in the Freelens app
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
