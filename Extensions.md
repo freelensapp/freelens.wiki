@@ -17,14 +17,14 @@ Freelens extension for [Kamaji](https://kamaji.clastix.io/), the Kubernetes Cont
 These extensions all have the wording freelens-extension-name.
 
 ## Extensions already adapted for Freelens and that are part of its organization
-* [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
-Displays Kubernetes resources and their relations as a real-time force-directed graph
 * [FluxCD](https://github.com/freelensapp/freelens-extension-fluxcd)<br/>
 Integrates FluxCD support
-
-## Extensions already adapted for Freelens
+* [Resource Map](https://github.com/freelensapp/freelens-resource-map-extension)<br/>
+Displays Kubernetes resources and their relations as a real-time force-directed graph
 * [Example](https://github.com/freelensapp/freelens-extension-example)<br/>
 The example extensions that might be used as a template by the developers.<br/>
+
+## Extensions already adapted for Freelens
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
 To view container logs and connect to them via shell.<br/>
 [Already included in the Freelens app, no need to install it anymore]
