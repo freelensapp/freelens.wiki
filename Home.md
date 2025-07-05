@@ -12,6 +12,6 @@ Freelens Free IDE for Kubernetes documentation
 
 - [Development](Development)
 - [Publishing](Publishing)
-- [Making extensions](Making-extensions)
+- [Creating extensions](Creating-extensions)
 - [We want You!](We-want-you!)
 
