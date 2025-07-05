@@ -7,6 +7,9 @@ This guide explains how to create a new extension for the [Freelens](https://git
 ## Prerequisites
 
 - Basic knowledge of JavaScript/TypeScript and Node.js
+- Documentation for an API of the original Lens 5.5.4 from [our
+  repository](https://github.com/freelensapp/freelens/tree/openlens/docs) or
+  an [original site](https://api-docs.k8slens.dev/v5.5.4/).
 - [Git](https://git-scm.com/)
 - [Node.js](https://nodejs.org/) installed — **Node.js version must match the version used by the main Freelens application**
 - A Node.js version manager such as [NVM](https://github.com/nvm-sh/nvm), [asdf](https://asdf-vm.com/), or [mise-en-place](https://mise.jdx.dev/) is highly recommended for managing Node.js versions.
