@@ -113,6 +113,7 @@ To avoid CSS class name conflicts with the main application or other extensions:
 - **In CSS modules, you can use class names from the main application.** Use `:global(ClassName)` syntax in your SCSS file.
 - **You should not rely on or override global Freelens styles unless explicitly intended.** You can use styles defined by components exposed in the Extensions API.
 - **You must explicitly import style files.** The bundler does not automatically load any CSS or SCSS files—you must import each style file you need.
+- **Avoid Windtail styles.** They are used by the main application and should not be added a second time by extension.
 
 ---
 
