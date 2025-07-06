@@ -106,11 +106,13 @@ To avoid CSS class name conflicts with the main application or other extensions:
   - Import them in your components:
     ```typescript
     import styles from './MyComponent.module.scss';
-    // usage: <div className={styles.button}>
+    import stylesInline from './MyComponent.module.scss?inline';
+    // usage: <><style>{stylesInline}</style><div className={styles.button}></>
     ```
   - This ensures class names are locally scoped and avoids conflicts automatically.
-- **You should not rely on or override global Freelens styles unless explicitly intended.**
-- **You must explicitly import style files** (e.g., `import styleInline from './MyComponent.scss?inline'` then `<style>{styleInline}</style>`). The bundler does not automatically load any CSS or SCSS files—you must import each style file you need.
+- **In CSS modules, you can use class names from the main application.** Use `:global(ClassName)` syntax in your SCSS file.
+- **You should not rely on or override global Freelens styles unless explicitly intended.** You can use styles defined by components exposed in the Extensions API.
+- **You must explicitly import style files.** The bundler does not automatically load any CSS or SCSS files—you must import each style file you need.
 
 ---
 
