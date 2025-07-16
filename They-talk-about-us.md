@@ -22,6 +22,7 @@ If you also have a source to report that talks about us, contact us and we will 
 ## Youtube
 
 * [Kubernetes GUIs deel 3: Freelens](https://www.youtube.com/watch?v=-7mX3POD278)
+* [Freelens vs Lens 2025: Which Free Kubernetes IDE Reigns Supreme?](https://www.youtube.com/watch?v=mp__FMq5SE8)
 
 ## Telegram
 
