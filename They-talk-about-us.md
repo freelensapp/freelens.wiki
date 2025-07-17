@@ -27,3 +27,7 @@ If you also have a source to report that talks about us, contact us and we will 
 ## Telegram
 
 * [Kubernative by Palark channel](https://t.me/kubernative)
+
+## X
+
+* [Kube Builders](https://x.com/kubebuilders/status/1945705288859881708)
