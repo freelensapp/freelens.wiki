@@ -25,7 +25,7 @@ Displays Kubernetes resources and their relations as a real-time force-directed 
 The example extensions that might be used as a template by the developers.<br/>
 
 ## Extensions created for Freelens
-* [Freelens Duplicate Extrnsion](https://github.com/omarluq/freelens-duplicate-extension)<br/>
+* [Freelens Duplicate Extension](https://github.com/omarluq/freelens-duplicate-extension)<br/>
 
 ## Extensions already adapted for Freelens
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
