@@ -28,8 +28,9 @@ Required for [Freelens official website](https://www.freelens.app/)
 Total: $245 per year (approximate)
 
 ## Donations
-Currently, 2025_04_19, the donations related to the Freelens project are:  
-Total: $348 per year (approximate) 
+Currently, 2025_08_02, the donations related to the Freelens project are:  
+Total: $528 per year (GitHub Sponsors Monthly Estimated Income) 
 
-Thanks to your support we are in the black after a few weeks!
-We will soon see with the core team and the community how to use the funds and we will share it!
+The [Freelens core team](https://github.com/freelensapp/freelens#core-team) evaluates, possibly interacting with the entire community, how to use the donations.
+
+We always thank those who donate to the project, and they can contact the [Freelens core team](https://github.com/freelensapp/freelens#core-team) at any time for information, participation, or suggestions.
