@@ -31,3 +31,7 @@ If you also have a source to report that talks about us, contact us and we will 
 ## X
 
 * [Kube Builders](https://x.com/kubebuilders/status/1945705288859881708)
+
+## Bluesky
+
+* [nixCraft](https://bsky.app/profile/cyberciti.biz/post/3lyt5rhpcks2h)
