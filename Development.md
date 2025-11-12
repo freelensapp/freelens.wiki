@@ -57,8 +57,8 @@ winget install pnpm.pnpm
 ```sh
 pnpm i
 pnpm build
-pnpm build:app dir
-# note: on Windows build:app must be ran in elevated mode
+pnpm build:app:dir
+# note: on Windows build:app:dir must be ran in elevated mode
 ```
 
 Run it from the directory:
@@ -111,6 +111,7 @@ pnpm build:app dmg pkg --x64
 To run the app in developer mode:
 
 ```sh
+pnpm build:dev
 pnpm dev
 ```
 
