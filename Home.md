@@ -6,6 +6,7 @@ Freelens Free IDE for Kubernetes documentation
 
 - [Extensions](Extensions)
 - [Expenses and Donations](Expenses-and-Donations)
+- [Fund an issue or earn money by developing](Fund-an-issue-or-earn-money-by-developing)
 - [They talk about us](They-talk-about-us)
 
 ## Developers
