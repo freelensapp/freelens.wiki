@@ -28,6 +28,7 @@ Core team = [Freelens core team](https://github.com/freelensapp/freelens#core-te
 7. Only those assigned to the issue can propose a PR.
 8. If not specified, it means that there is no set time limit within which to propose and have a PR accepted to earn the bounty.
 9. If a long time has passed or the core team recognizes that the candidate failed to resolve the issue the core team can choose to reassign the issue to another candidate.
+10. You cannot propose a PR if you have not first at least verified that the build is carried out correctly.
 
 
 
