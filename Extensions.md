@@ -13,6 +13,8 @@ Below we list, thanks to your reports, the various extensions based on what was 
 Automate complex tasks and enhance productivity through GenAI & LLMs.
 * [freelens-kamaji-extension](https://github.com/freelensapp/freelens-kamaji-extension)<br/>
 Freelens extension for [Kamaji](https://kamaji.clastix.io/), the Kubernetes Control Plane Manager<br/>
+* [freelens-sveltos-extension](https://github.com/freelensapp/freelens-sveltos-extension)<br/>
+Freelens extension for [Sveltos](https://projectsveltos.github.io/sveltos/main/), the Kubernetes Add-on Controller<br/>
 * [freelens-karpenter-extension](https://github.com/freelensapp/freelens-karpenter-extension)<br/>
 Freelens extension for [Karpenter](https://karpenter.sh/), the Kubernetes Node Autoscaler<br/>
 <br/>
