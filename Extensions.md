@@ -31,6 +31,7 @@ The example extensions that might be used as a template by the developers.<br/>
 ## Extensions created for Freelens
 * [Freelens Duplicate Extension](https://github.com/omarluq/freelens-duplicate-extension)<br/>
 * [Freelens Jobset Extension](https://github.com/mike-callahan/freelens-jobset-extension)<br/>
+* [Freelens Pod File Browser Extension](https://github.com/masoudei/freelens-pod-filebrowser)<br/>
 
 ## Extensions already adapted for Freelens
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
