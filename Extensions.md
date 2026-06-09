@@ -32,6 +32,7 @@ The example extensions that might be used as a template by the developers.<br/>
 * [Freelens Duplicate Extension](https://github.com/omarluq/freelens-duplicate-extension)<br/>
 * [Freelens Jobset Extension](https://github.com/mike-callahan/freelens-jobset-extension)<br/>
 * [Freelens Pod File Browser Extension](https://github.com/masoudei/freelens-pod-filebrowser)<br/>
+* [Freelens ArgoCD Extension](https://github.com/Sebastian-Prokesch/freelens-argocd-extension)<br/>
 
 ## Extensions already adapted for Freelens
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
