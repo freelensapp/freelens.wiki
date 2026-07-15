@@ -34,6 +34,7 @@ The example extensions that might be used as a template by the developers.<br/>
 * [Freelens Pod File Browser Extension](https://github.com/masoudei/freelens-pod-filebrowser)<br/>
 * [Freelens ArgoCD Extension](https://github.com/Sebastian-Prokesch/freelens-argocd-extension)<br/>
 * [Freelens Workload Topology](https://github.com/agent-jeong/freelens-workload-topology)<br/>
+* [Freelens Credential Explorer](https://github.com/bladepina/freelens-credential-explorer)<br/>
 
 ## Extensions already adapted for Freelens
 * [Node Pod Menu](https://github.com/freelensapp/freelens-node-pod-menu)<br/>
