@@ -7,9 +7,9 @@ workflow first that creates a new PR for a new version, then it triggers
 As all other automated workflows, it uses `automated` environment.
 
 The [release](.github/workflows/release.yaml) workflow runs on new tag and
-first creates a hidden pre-release, then each worker adds a binary artifact to
-it and after they are all finished correctly, the release is marked as the
-latest.
+first creates a draft release, then each worker adds a binary artifact to
+it and after they are all finished correctly, the release is published and
+marked as the latest.
 
 The `signing` environment with all secrets used for it works only from `v*`
 tags and `sign/*` branches. The branches might be created for fixing existing
@@ -137,9 +137,9 @@ and it should be merged by the Scoop project after some time.
 
 ## Snapcraft
 
-The updates are handled in our
+The snap recipe lives in our
 [freelensapp/freelens-snap](https://github.com/freelensapp/freelens-snap)
-repository by the Renovate bot.
+repository. Version bumps are handled by the Renovate bot.
 
 If the bot does not see the new release yet, it might be triggered from
 [Dependency Dashboard](https://github.com/freelensapp/freelens-snap/issues/4).
@@ -147,13 +147,35 @@ It should create a new PR for a new version.
 
 PR must be reviewed and then merged manually.
 
-Snapcraft build service uses a forked repository
-[dex4er/freelens-snap](https://github.com/dex4er/freelens-snap) as the source,
-then the fork must be synced to start the new build visible on
-[builds](https://snapcraft.io/freelens/builds) page.
+The snap is built and published directly from that repository by GitHub
+Actions — no forked repository is required (it previously used the
+[dex4er/freelens-snap](https://github.com/dex4er/freelens-snap) fork, which had
+to be synced manually; that is no longer the case).
 
-All automated builds go to the edge channel, then can be promoted to stable
-manually on [releases](https://snapcraft.io/freelens/releases) page.
+- The
+[Publish](https://github.com/freelensapp/freelens-snap/blob/main/.github/workflows/publish.yaml)
+workflow (weekly schedule on Mondays at 04:00 UTC, or manual
+`workflow_dispatch`) builds amd64 and arm64 with `snapcore/action-build`,
+publishes to the **candidate** channel with `snapcore/action-publish`, then a
+follow-up job automatically promotes **candidate → stable** with
+`snapcraft promote`.
+- The
+[Publish nightly builds](https://github.com/freelensapp/freelens-snap/blob/main/.github/workflows/publish-nightly-builds.yaml)
+workflow (daily at 04:00 UTC) builds from the `nightly-builds` branch against
+the latest
+[freelens-nightly-builds](https://github.com/freelensapp/freelens-nightly-builds)
+release and publishes to the **edge** channel.
+
+Builds and channel status are visible on the
+[builds](https://snapcraft.io/freelens/builds) and
+[releases](https://snapcraft.io/freelens/releases) pages.
+
+_Secrets and variables_
+
+`publishing` environment:
+
+- `SNAPCRAFT_TOKEN`: Snapcraft store credentials, used as `SNAPCRAFT_STORE_CREDENTIALS` by `action-publish` and `snapcraft promote`.
+- `GH_TOKEN`: PAT used by the nightly workflow to read the latest `freelens-nightly-builds` release.
 
 ## WinGet
 
