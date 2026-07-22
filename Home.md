@@ -11,7 +11,8 @@ Freelens Free IDE for Kubernetes documentation
 
 ## Developers
 
-- [Development](Development)
+- [Contributing](https://github.com/freelensapp/freelens/blob/main/CONTRIBUTING.md)
+- [Development](https://github.com/freelensapp/freelens/blob/main/DEVELOPMENT.md)
 - [Publishing](Publishing)
 - [Creating extensions](Creating-extensions)
 - [We want You!](We-want-you!)
