@@ -16,3 +16,7 @@ Freelens Free IDE for Kubernetes documentation
 - [Publishing](https://github.com/freelensapp/freelens/discussions/2295)
 - [Creating extensions](https://github.com/freelensapp/freelens/discussions/2296)
 - [We want You!](https://github.com/freelensapp/freelens/discussions/2297)
+
+## Security and quality
+
+- [Security scan for main branch](https://github.com/freelensapp/freelens/discussions/2243)
